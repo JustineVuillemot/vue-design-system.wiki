@@ -222,7 +222,7 @@ Patterns are UI patterns that fall on the more complex side of the spectrum. Pat
 
 The exact same rules apply to both `Patterns` and `Elements`. From Vue.js’s perspective these are all `Vue Components`, but for the sake of communication between different teams, diciplines and stakeholders we need a set of unified terms and hierarchy for a system.
 
-To better understand the hierarchy and terms used in this project, see [System Hierarchy section](#terminology).
+To better understand the hierarchy and terms used in this project, see [System Hierarchy section](https://github.com/viljamis/vue-design-system/wiki/terminology#hierarchy-visualized).
 
 
 ## `Templates`
