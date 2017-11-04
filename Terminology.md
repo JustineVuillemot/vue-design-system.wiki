@@ -1,5 +1,3 @@
-# Terminology
-
 The following terminology is used throughout Vue Design System. It’s a good idea to get familiar with these concepts before diving deeper.
 
 * **Principles** are a set of established design principles that are at the heart of the system. They should guide you when working with *Tokens*, *Elements*, *Patterns* and *Templates* listed below.
