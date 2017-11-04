@@ -1,6 +1,6 @@
 ### `Tokens`
 
-Tokens are the visual design atoms of the design system. Specifically, they are named entities that store visual design attributes. SalesForce’s system has [a great example](https://www.lightningdesignsystem.com/design-tokens/).
+Tokens are the visual design atoms of the design system. Specifically, they are named entities that store visual design attributes.
 
 
 #### Creating a new `Token`
