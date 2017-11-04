@@ -8,8 +8,6 @@ Even though this is a system prototyping tool first and foremost, it has all the
 
 Made by [@viljamis](https://twitter.com/viljamis) and other contributors. See also **[the official website](https://vueds.com) of Vue Design System.**
 
-[![Screenshot](./preview.gif)](https://vueds.com/)
-
 
 ## Features
 
