@@ -16,5 +16,5 @@ Made by [@viljamis](https://twitter.com/viljamis) and other contributors. See al
 5. [Directory structure](https://github.com/viljamis/vue-design-system/wiki/directory-structure)
 6. [Getting started](https://github.com/viljamis/vue-design-system/wiki/getting-started)
 7. [Working with the system](https://github.com/viljamis/vue-design-system/wiki/working-with-the-system)
-8. [Editing documentation](https://github.com/viljamis/vue-design-system/wiki/editing-documentation)
+8. [Editing Living documentation](https://github.com/viljamis/vue-design-system/wiki/editing-living-documentation)
 9. [Frequently asked questions](https://github.com/viljamis/vue-design-system/wiki/frequently-asked-questions-(FAQ))
