@@ -13,7 +13,7 @@ We use the **names** to communicate about `Tokens`, `Elements`, `Patterns` and `
  * font-face-name      * missing-glyph
 ```
 
-### Prefixing Names
+## Prefixing Names
 
 There are a few rules around prefixing things, that you’ll want to follow to keep the system consistent:
 
