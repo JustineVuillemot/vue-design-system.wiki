@@ -1,9 +1,9 @@
-### `Tokens`
+## `Tokens`
 
 Tokens are the visual design atoms of the design system. Specifically, they are named entities that store visual design attributes.
 
 
-#### Creating a new `Token`
+### Creating a new `Token`
 
 Creating a new design token is as simple as navigating to `/src/tokens/` and editing any of the YAML files. I strongly recommend you to see what kind of example tokens `spacing.yml` or `color.yml` already have inside of them.
 
@@ -59,7 +59,7 @@ global:
 ```
 
 
-#### Using a `Token`
+### Using a `Token`
 
 Since tokens are imported globally, you can use them inside any `Element`, `Pattern` or `Template` without extra work. Using a token is as simple as:
 
@@ -74,15 +74,15 @@ Since tokens are imported globally, you can use them inside any `Element`, `Patt
 Vue Design System uses [Theo](https://github.com/salesforce-ux/theo) to transform and format the design tokens from YAML to both JSON and SCSS formats. To learn more about using and formatting `Tokens`, see [Theo’s documentation](https://github.com/salesforce-ux/theo).
 
 
-### `Elements`
+## `Elements`
 
 Elements are the smallest basic structures of a UI. They can not be broken down any further. Buttons, links, and inputs are good examples. Elements utilize `Tokens`.
 
-#### Creating a new `Element`
+### Creating a new `Element`
 
 To create a new element, you will first want to navigate to `/src/elements/` and create a new `.vue` file. Element names don’t have a prefix, but it’s recommended that they are *multiword* or otherwise compatible with existing and future HTML elements *(to learn more, see [Naming of Things](#naming-of-things)).*
 
-#### For the sake of simplicity, let’s imagine you’re creating a button:
+### For the sake of simplicity, let’s imagine you’re creating a button:
 
 First, name your file for example `VueButton.vue`.
 
@@ -142,7 +142,7 @@ In the above example, I’ve also added some basic style properties which utiliz
 
 See below for additional examples about passing `props` to `Elements` and `Patterns`.
 
-##### Example `Element` with a custom `props`:
+#### Example `Element` with a custom `props`:
 
 ```html
 <template>
@@ -159,7 +159,7 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 </script>
 ```
 
-##### Example of a `Template` utilizing the above `Element` and `props`:
+#### Example of a `Template` utilizing the above `Element` and `props`:
 
 ```html
 <template>
@@ -181,7 +181,7 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 ```
 
 
-#### Using an `Element`
+### Using an `Element`
 
 Now that you’ve created your first custom element, it’s time to use it inside one of the `Patterns` or `Templates`. To do this, you will have to first import your *element:*
 
@@ -216,7 +216,7 @@ As you can see, we’ve also added some basic text content inside our `Element` 
 ```
 
 
-### `Patterns`
+## `Patterns`
 
 Patterns are UI patterns that fall on the more complex side of the spectrum. Patterns can consist of both `Elements` and `Tokens`.
 
@@ -225,85 +225,6 @@ The exact same rules apply to both `Patterns` and `Elements`. From Vue.js’s pe
 To better understand the hierarchy and terms used in this project, see [System Hierarchy section](#terminology).
 
 
-### `Templates`
+## `Templates`
 
 Templates exist to document the layout and structure of a section or the entirety of an interface. Templates can consist of `Patterns`, `Elements` and `Tokens`.
-
-
-## Editing Documentation
-
-System’s components are documented based on the comments in your source code and readme files that live inside `/docs/`. Each `Element`, `Pattern` and `Template` can also include a custom block called `<docs/>`, which is used to provide an example of the markup. Like this:
-
-````html
-<docs>
-  ```jsx
-  <wrapper>I’m an example that will be shown in docs.</wrapper>
-  ```
-</docs>
-````
-
-In addition, you can include JSDoc style comment blocks inside your `<script/>` which will be shown in the documentation. An example:
-
-````html
-<script>
-  /**
-   * A wrapper element is used to wrap elements and patterns.
-   */
-  export default {
-    name: 'Wrapper',
-    props: {
-      /**
-       * The html element name used for the wrapper.
-       */
-      type: {
-        type: String,
-        default: 'div'
-      }
-    }
-  }
-</script>
-````
-
-Finally, the wrapper `Element` with all the documentation added:
-
-````html
-<template>
-  <component :is="type" class="wrapper">
-    <slot/>
-  </component>
-</template>
-
-<script>
-  /**
-   * A wrapper element is used to wrap elements and patterns.
-   */
-  export default {
-    name: 'Wrapper',
-    props: {
-      /**
-       * The html element name used for the wrapper.
-       */
-      type: {
-        type: String,
-        default: 'div'
-      }
-    }
-  }
-</script>
-
-<style lang="scss" scoped>
-  .wrapper {
-    @include reset;
-    width: 100%;
-    padding: $space-large;
-  }
-</style>
-
-<docs>
-  ```jsx
-  <wrapper>I’m an example that will be shown in docs.</wrapper>
-  ```
-</docs>
-````
-
-To learn more about the documentation format and what you can do with it, Please refer to [Vue Styleguidist’s official docs](https://github.com/vue-styleguidist/vue-styleguidist/tree/master/docs) on GitHub.
