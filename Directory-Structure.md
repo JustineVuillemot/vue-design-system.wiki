@@ -6,7 +6,7 @@ There’s also `Styles` directory which includes generic `functions`, `mixins` a
 
 `Router` maps `Templates` to the routes and lets vue-router know when and where to render them.
 
-Finally, `docs` includes any custom content that is shown in the system documentation.
+Finally, `docs` includes any custom content that is shown in the living system documentation.
 
 ```bash
 ├─ src
