@@ -9,7 +9,7 @@ Made by [@viljamis](https://twitter.com/viljamis) and other contributors. See al
 
 ## Wiki Sections
 
-1. [Introduction](https://github.com/viljamis/vue-design-system/wiki/home)
+1. [Introduction](https://github.com/viljamis/vue-design-system/wiki)
 2. [Examples](https://github.com/viljamis/vue-design-system/wiki/examples)
 3. [Terminology](https://github.com/viljamis/vue-design-system/wiki/terminology)
 4. [Naming of things](https://github.com/viljamis/vue-design-system/wiki/naming-of-Things)
