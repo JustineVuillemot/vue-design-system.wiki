@@ -27,4 +27,19 @@ Vue Design System uses the following convention for naming different sizes:
 
 * **Default:** The default unit is always called `base`.
 * **Smaller than Default:** When you want to define a size that is smaller than `base` it has to be either `small` or `tiny`.
-* **Larger than Default:** When you want to define a size that is larger than `base` we use `medium`, `large`, `x-large`, `xx-large` and so on.
+* **Larger than Default:** When you want to define a size that is larger than `base` we use `medium`, `large`, `x-large`, `xx-large` and so on. A concrete example would looks like this:
+
+```
+font_size_xx_large:
+  value: "64px"
+font_size_x_large:
+  value: "48px"
+font_size_large:
+  value: "24px"
+font_size_base:
+  value: "16px"
+font_size_small:
+  value: "13px"
+font_size_tiny:
+  value: "11px"
+```
