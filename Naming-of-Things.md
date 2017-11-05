@@ -20,3 +20,11 @@ There are a few rules around prefixing things, that you’ll want to follow to k
 
 * **Tokens:** Token names always start with a category name and a hyphen. For example `color-` or `space-`. If you have subcategories, include them in the naming as well and separate with hyphen, Example: `color-primary-` or `color-secondary-`.
 * **Element, Pattern & Templates:** Names don’t have a prefix, but *should be* multiword or otherwise compatible with existing and future HTML elements.
+
+## Naming Sizes
+
+Vue Design System uses the following convention for naming different sizes:
+
+* **Default:** The default unit is always called `base`.
+* **Smaller than Default:** When you want to define a size that is smaller than `base` it has to be either `small` or `tiny`.
+* **Larger than Default:** When you want to define a size that is larger than `base` we use `medium`, `large`, `x-large`, `xx-large` and so on.
