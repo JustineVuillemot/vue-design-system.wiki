@@ -33,6 +33,6 @@ Vue Design System is not a front-end component library and never will be. Instea
 
 Tools like Jekyll or Middleman give you a bit too much freedom in my opinion, which makes it harder for people to follow specific guidelines or a workflow.
 
-### Where are the molecules?
+### Where are molecules *(from Atomic Design)?*
 
 The structure of Vue Design System is based on my personal experience working on design systems and aims to simplify certain aspects. Compared to Atomic Design, this setup doesn’t include molecule level at all. It’s omitted to help reduce the complexity of the system for its end-users.
