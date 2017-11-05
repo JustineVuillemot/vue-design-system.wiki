@@ -1,4 +1,4 @@
-Component QA is used whenever someone wants to merge a new component to the system. Most of the steps below are from Nathan Curtis’ [Component QA article](https://medium.com/eightshapes-llc/component-qa-in-design-systems-b18cb4decb9c) and work more as a guideline. You may want to edit these to fit your own organization’s goals.
+Component QA is used whenever someone wants to merge a new component to the system. The steps below are from Nathan Curtis’ [Component QA article](https://medium.com/eightshapes-llc/component-qa-in-design-systems-b18cb4decb9c) and work more as a guideline. You may want to edit these to fit your own organization’s goals.
 
 ## 1. Visual Quality
 
