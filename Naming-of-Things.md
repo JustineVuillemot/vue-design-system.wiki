@@ -1,5 +1,6 @@
 We use the **names** to communicate about `Tokens`, `Elements`, `Patterns` and `Templates`. Hence, they must be short, meaningful and pronounceable. Each name must be:
 
+* **Verb Rather Than Noun:** To understand the purpose, focus on what it does rather than what you think it is. This helps us broaden potential use cases as well as define its purpose more accurately.
 * **Multiword:** Names should be most of the time multi-word, except for root App component: This prevents conflicts with [existing and future HTML elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), since all HTML elements are a single word.
 * **Meaningful:** Not over specific, not overly abstract.
 * **Short:** Maximum of 2 or 3 words.
