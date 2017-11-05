@@ -7,4 +7,5 @@
 5. [Directory Structure](https://github.com/viljamis/vue-design-system/wiki/directory-structure)
 5. [Working with the System](https://github.com/viljamis/vue-design-system/wiki/working-with-the-system)
 7. [Editing Living Documentation](https://github.com/viljamis/vue-design-system/wiki/editing-living-documentation)
-8. [Frequently Asked Questions](https://github.com/viljamis/vue-design-system/wiki/frequently-asked-questions-(FAQ))
+8. [Component QA](https://github.com/viljamis/vue-design-system/wiki/Component-QA)
+9. [Frequently Asked Questions](https://github.com/viljamis/vue-design-system/wiki/frequently-asked-questions-(FAQ))
