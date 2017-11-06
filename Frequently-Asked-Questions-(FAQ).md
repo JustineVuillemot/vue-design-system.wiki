@@ -29,7 +29,7 @@ Vue Design System is not a front-end component library and never will be. Instea
 
 **Short answer:** Just a personal preference that I’ve noticed working with my clients.
 
-**Long(er) answer:** Based on my experience Vue.js is simpler and faster to learn than React.js. If you know HTML and CSS you’re pretty much ready to start using this tool. These things are important when we’re trying to move designers further away from static design tools. In addition, tools like Jekyll or Middleman give you a bit too much freedom, which makes it hard for people to follow specific guidelines or a workflow.
+**Long(er) answer:** Based on my experience Vue.js is simpler and faster to learn than React.js. If you know HTML and CSS you’re pretty much ready to start using this tool. These things become important when we want to involve designers into the process and move further away from static design tools. In addition, tools like Jekyll or Middleman give you a bit too much freedom, which makes it hard for people to follow specific guidelines or a workflow.
 
 ### Where are molecules *(from Atomic Design)?*
 
