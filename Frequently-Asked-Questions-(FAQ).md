@@ -33,4 +33,4 @@ Vue Design System is not a front-end component library and never will be. Instea
 
 ### Where are molecules *(from Atomic Design)?*
 
-The structure of Vue Design System is based on my personal experience working on design systems and aims to simplify certain aspects. Compared to Atomic Design, this setup doesn’t include molecule level at all. It’s omitted to help reduce the complexity of the system for its end-users.
+Compared to Atomic Design, this setup doesn’t include molecule level at all. It’s omitted to help reduce the complexity of the system for its end-users.
