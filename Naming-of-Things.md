@@ -23,7 +23,7 @@ There are a few rules around prefixing things, that you’ll want to follow to k
 
 ## Naming Sizes
 
-Vue Design System uses the following convention for naming different sizes:
+Vue Design System uses the following convention:
 
 * **Default:** The default unit is always called `base`.
 * **Smaller than default:** When you want to define a size that is smaller than `base` it should be named either `small` or `tiny`.
