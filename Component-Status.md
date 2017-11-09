@@ -6,13 +6,7 @@ Components in the system are labelled with status labels that reflect their stat
    * @version `prototype`
    */
   export default {
-    name: 'Heading',
-    props: {
-      level: {
-        type: String,
-        default: 'h1'
-      }
-    }
+    name: 'Heading'
   }
 </script>
 ```
