@@ -26,3 +26,5 @@ You can see all available statuses listed below:
 | Prototype     | Red           | Do not implement!        |
 | WIP           | Yellow        | Work-in-progress…        |
 | Ready         | Green         | Ready to be used.        |
+
+For a concrete example of how this looks like in the living system documentation, see [vueds.com](https://vueds.com/#heading)
