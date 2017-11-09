@@ -17,7 +17,7 @@ Components in the system are labelled with a status labels reflecting their stat
 </script>
 ```
 
-You can see all available status listed below:
+You can see all available statuses listed below:
 
 
 | Label         | Color         | Description              |
