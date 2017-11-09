@@ -1,4 +1,4 @@
-Components in the system are labelled with a status labels reflecting their state of completion. This can be achieved by using JSDoc style comments inside the `<code/>` block. Like this:
+Components in the system are labelled with status labels reflecting their state of completion. This can be achieved by using JSDoc style comments inside the `<code/>` block. Like this:
 
 ```html
 <script>
