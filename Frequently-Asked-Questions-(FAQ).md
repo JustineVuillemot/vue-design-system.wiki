@@ -4,7 +4,7 @@ This is the expected behaviour. It’s done to highlight issues with scoping. El
 
 ### I’m trying to use the default `Icon` element included, but can’t figure out what icons are available?
 
-Currently you can use any icon from [Font Awesome](http://fontawesome.io/icons/). Icons are inside the `static/icons` directory, so you can also just replace the default SVG icons with your own.
+Icons are inside `src/assets/icons` directory, so you can just add any icons that you need. Use for example SVG files from [Font Awesome](https://github.com/encharm/Font-Awesome-SVG-PNG/tree/master/black/svg).
 
 ### I want to use another typeface, how do I change it?
 
