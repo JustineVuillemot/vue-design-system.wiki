@@ -25,10 +25,6 @@ Vue Design System is not a front-end component library and never will be. Instea
 }
 ```
 
-### I’m trying to build the documentation using `npm run styleguide:build` but icon asset URLs don’t work?
-
-This is [a known issue](https://github.com/viljamis/vue-design-system/issues/11) at the moment. To go around it you need to manually copy the `/static` folder and its contents into the styleguide build directory. 
-
 ### Why Vue.js and not React.js, Jekyll, or some other tool?
 
 **Short answer:** A personal preference that I’ve noticed working with my clients.
