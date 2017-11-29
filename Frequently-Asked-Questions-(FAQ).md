@@ -10,6 +10,38 @@ Icons are inside `src/assets/icons` directory, so you can just add any icons tha
 
 Vue Design System uses Typekit’s [Web Font Loader](https://github.com/typekit/webfontloader) which is easy to configure. To load your own font files, see [Getting Started with WebFontLoader](https://github.com/typekit/webfontloader#get-started). Currently, the app is loading *Fira Sans* and a few different weights from Google Fonts. See `src/utils/webFontLoader.js` for an example.
 
+### I want to use design tokens in JavaScript as well, is that possible?
+
+Definitely! First, import tokens inside the component you want to use them in:
+
+```html
+<script>
+  import designTokens from "@/assets/tokens/tokens.raw.json";
+</script>
+```
+
+Then, pass the data:
+
+```html
+<script>
+export default {
+  data() {
+    return {
+      tokens: designTokens.props
+    };
+  }
+};
+</script>
+```
+
+Once done, you can utilize tokens inside `<template>` like this:
+
+```html
+<template>
+  <a-thing :style="{color: tokens.color_vermilion.value}" />
+</template>
+```
+
 ### Why aren’t there more components by default?
 
 Vue Design System is not a front-end component library and never will be. Instead it tries to provide you and your team a set of organized tools, patterns & practices to build upon, so that you can get started with the actual design system faster.
