@@ -60,7 +60,7 @@ global:
 ```
 
 
-### Using a `Token`
+### Using a `Token` in SCSS
 
 Since tokens are imported globally, you can use them inside any `Element`, `Pattern` or `Template` without extra work. Using a token is as simple as:
 
@@ -73,6 +73,10 @@ Since tokens are imported globally, you can use them inside any `Element`, `Patt
 ```
 
 Vue Design System uses [Theo](https://github.com/salesforce-ux/theo) to transform and format the design tokens from YAML to both JSON and SCSS formats. To learn more about using and formatting `Tokens`, see [Theo’s documentation](https://github.com/salesforce-ux/theo).
+
+### Using a `Token` in JS
+
+* **[See FAQ](https://github.com/viljamis/vue-design-system/wiki/Frequently-Asked-Questions-(FAQ)#i-want-to-use-design-tokens-in-javascript-as-well-is-that-possible)**
 
 
 ## `Elements`
