@@ -22,13 +22,13 @@ Build your Design System for production with minification _(Allows the design sy
 npm run build:system
 ```
 
-Build the Vue App for production with minification:
+Build Vue.js app for production with minification:
 
 ```bash
 npm run build
 ```
 
-Build for production and view the bundle analyzer report:
+Build Vue.js app for production and view the bundle analyzer report:
 
 ```bash
 npm run build --report
