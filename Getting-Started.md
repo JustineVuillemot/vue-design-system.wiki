@@ -8,6 +8,8 @@ cd vue-design-system
 npm install
 ```
 
+Make sure that you also have the latest [Node.js](https://nodejs.org/en/) _(at least 8.6.0)_ installed as Vue Design System uses ES7 features.
+
 After installing dependencies, you can start up and serve the project at [http://localhost:8080](http://localhost:8080), by running the below command. This will also start up and serve the living documentation at [http://localhost:6060](http://localhost:6060).
 
 ```bash
