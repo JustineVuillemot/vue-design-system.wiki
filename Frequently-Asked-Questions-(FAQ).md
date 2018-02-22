@@ -57,7 +57,7 @@ Vue Design System is not a front-end component library and never will be. Instea
 }
 ```
 
-### Is it possible to disable the browser from auto opening when starting up the server?
+### Is it possible to disable browser from auto opening a new window when starting up the server?
 
 Definitely. Change the `autoOpenBrowser` [setting in config](https://github.com/viljamis/vue-design-system/blob/master/config/index.js#L38) to `false`.
 
