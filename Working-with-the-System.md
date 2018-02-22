@@ -174,49 +174,17 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 </template>
 
 <script>
-  import VueLink from '@/elements/VueLink';
-
   export default {
     name: 'MyTemplate',
-    components: {
-      vueLink: VueLink,
-    },
   };
 </script>
-```
-
-
-### Using an `Element`
-
-Now that you’ve created your first custom element, it’s time to use it inside one of the `Patterns` or `Templates`. To do this, you will have to first import your *element:*
-
-```html
-<script>
-  import VueButton from '@/elements/VueButton';
-
-  export default {
-    components: {
-      vueButton: VueButton,
-    },
-  };
-</script>
-```
-
-Once imported in `<script/>`, you can start using the element in your `<template/>`:
-
-```html
-<template>
-  <vue-button>
-    This content overrides the default slot
-  </vue-button>
-</template>
 ```
 
 As you can see, we’ve also added some basic text content inside our `Element` to override the default `<slot/>` contents. If wanted, we could also use the element as is, with the default *slot* contents shown:
 
 ```html
 <template>
-  <vue-button/>
+  <vue-link/>
 </template>
 ```
 
