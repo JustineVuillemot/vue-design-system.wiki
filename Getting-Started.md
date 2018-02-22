@@ -16,7 +16,13 @@ After installing dependencies, you can start up and serve the project at [http:/
 npm start
 ```
 
-Build for production with minification *(currently builds only the playground):*
+Build Design System for production with minification _(After this step the system can be published as a private NPM module and imported ad an ES6 module):_
+
+```bash
+npm run build:system
+```
+
+Build the Vue App for production with minification:
 
 ```bash
 npm run build
