@@ -16,7 +16,7 @@ After installing dependencies, you can start up and serve the project at [http:/
 npm start
 ```
 
-Build Design System for production with minification _(After this step the system can be published as a private NPM module and imported ad an ES6 module):_
+Build your Design System for production with minification _(Allows the design system to be published and used as an NPM module):_
 
 ```bash
 npm run build:system
