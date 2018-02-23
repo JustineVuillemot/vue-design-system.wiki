@@ -16,14 +16,15 @@ In addition, you can include JSDoc style comment blocks inside your `<script/>` 
    * A wrapper element is used to wrap elements and patterns.
    */
   export default {
-    name: 'Wrapper',
+    name: "Wrapper",
+    version: "prototype",
     props: {
       /**
        * The html element name used for the wrapper.
        */
       type: {
         type: String,
-        default: 'div'
+        default: "div"
       }
     }
   }
@@ -44,14 +45,15 @@ Finally, the wrapper `Element` with all the documentation added:
    * A wrapper element is used to wrap elements and patterns.
    */
   export default {
-    name: 'Wrapper',
+    name: "Wrapper",
+    version: "prototype",
     props: {
       /**
        * The html element name used for the wrapper.
        */
       type: {
         type: String,
-        default: 'div'
+        default: "div"
       }
     }
   }
