@@ -130,7 +130,8 @@ Moving further, we can also add default content for the `<slot/>` that will be s
 
 <script>
   export default {
-    name: 'VueButton',
+    name: "VueButton",
+    version: "prototype"
   };
 </script>
 
@@ -158,8 +159,9 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 
 <script>
   export default {
-    name: 'VueLink',
-    props: ['href'],
+    name: "VueLink",
+    version: "prototype",
+    props: ["href"],
   };
 </script>
 ```
@@ -175,7 +177,8 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 
 <script>
   export default {
-    name: 'MyTemplate',
+    name: "MyTemplate",
+    version: "prototype",
   };
 </script>
 ```
