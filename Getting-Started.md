@@ -1,4 +1,4 @@
-Get started by cloning the repo and installing dependencies:
+**Get started by cloning the repo and installing dependencies:**
 
 ```bash
 git clone git@github.com:viljamis/vue-design-system.git
