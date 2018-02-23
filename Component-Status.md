@@ -22,4 +22,4 @@ For a concrete example, see [ExampleComponent.vue](https://github.com/viljamis/v
 | wip           | Yellow        | Work-in-progress…        |
 | ready         | Green         | Ready to be used.        |
 
-For a concrete example of how this looks like in the living system documentation, see [vueds.com](https://vueds.com/#heading)
+For an example of how this looks like in the living system documentation, see [vueds.com](https://vueds.com/#heading)
