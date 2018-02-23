@@ -19,9 +19,13 @@ Finally, `docs` includes any custom content that is shown in the living system d
 │   ├─ utils
 │   ├─ assets
 │   │   └─ icons
-│   └─ App.vue
+│   ├─ App.vue
+│   ├─ ExampleComponent.vue
+│   ├─ main.js
+│   └─ system.js
 ├─ docs
-│   └─ components
+│   ├─ components
+│   └─ utils
 ├─ config
 └─ build
 ```
