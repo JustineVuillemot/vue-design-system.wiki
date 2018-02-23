@@ -12,7 +12,7 @@ Components in the system are labelled with status labels that reflect their stat
 </script>
 ```
 
-You can see all available statuses listed below:
+For a concrete example, see [ExampleComponent.vue](https://github.com/viljamis/vue-design-system/blob/master/src/ExampleComponent.vue#L18-L29). You can see all available statuses listed below:
 
 
 | Label         | Color         | Description              |
