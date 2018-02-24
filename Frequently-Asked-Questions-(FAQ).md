@@ -1,7 +1,3 @@
-### I’m working on a new component, but the text is displayed in Comic Sans with red color?
-
-This is the expected behaviour. It’s done to highlight issues with scoping. Elements and Components should have fonts, spacing, etc. defined inside them to keep things as modular as possible. If you need to remove this functionality for some reason, see `src/App.vue` styles.
-
 ### I’m trying to use the default `Icon` element included, but can’t figure out what icons are available?
 
 Icons are inside `src/assets/icons` directory, so you can just add any icons that you need. Use for example SVG files from [Font Awesome](https://github.com/encharm/Font-Awesome-SVG-PNG/tree/master/black/svg).
