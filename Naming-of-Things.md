@@ -43,3 +43,24 @@ font_size_small:
 font_size_tiny:
   value: "11px"
 ```
+
+## Naming Colors
+
+Vue Design System uses the following convention:
+
+* **Default:** The default base color is always called `color-{name}`.
+* **Darker than default:** When you want to define a shade, use either `color-{name}-dark`, `color-{name}-darker` or `color-{name}-darkest`.
+* **Lighter than default:** When you want to define a tint, use `color-{name}-light`, `color-{name}-lighter`, `color-{name}-lightest` and so on. A concrete example of this looks like:
+
+```
+color_red_darker:
+  value: "hsla(7, 83%, 33%, 1)"
+color_red_dark:
+  value: "hsla(7, 83%, 43%, 1)"
+color_red:
+  value: "hsla(7, 83%, 53%, 1)"
+color_red_light:
+  value: "hsla(7, 83%, 63%, 1)"
+color_red_lighter:
+  value: "hsla(7, 83%, 73%, 1)"
+```
