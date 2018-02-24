@@ -9,4 +9,4 @@
 * **[Contributing](https://github.com/viljamis/vue-design-system/blob/master/CONTRIBUTING.md)**
 * **[Code of Conduct](https://github.com/viljamis/vue-design-system/blob/master/CODE_OF_CONDUCT.md)**
 * **[Frequently Asked Questions](<https://github.com/viljamis/vue-design-system/wiki/frequently-asked-questions-(FAQ)>)**
-* *** [Changelog](https://github.com/viljamis/vue-design-system/releases)**
+* **[Changelog](https://github.com/viljamis/vue-design-system/releases)**
