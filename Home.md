@@ -1,4 +1,4 @@
-# Vue Design System Documentation
+# Documentation
 
 [Vue Design System](https://vueds.com) is an open source tool for building UI Design Systems with [Vue.js](https://vuejs.org). It provides you and your team a set of organized tools, patterns & practices to build upon, so that you can get started on the actual product faster.
 
