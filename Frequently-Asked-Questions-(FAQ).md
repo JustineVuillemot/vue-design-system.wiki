@@ -57,6 +57,10 @@ Vue Design System is not a front-end component library and never will be. Instea
 
 Definitely. Change the `autoOpenBrowser` [setting in config](https://github.com/viljamis/vue-design-system/blob/master/config/index.js#L69) to `false`.
 
+### I want to start using Vue Design System with an existing Vue.js project, is that possible?
+
+Definitely possible, but I’m still working on the documentation. If you want to help, let me know.
+
 ### Why Vue.js and not React.js, Jekyll, or some other tool?
 
 **Short answer:** A personal preference that I’ve noticed working with my clients.
