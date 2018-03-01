@@ -131,8 +131,9 @@ Moving further, we can also add default content for the `<slot/>` that will be s
 <script>
   export default {
     name: "VueButton",
-    version: "prototype"
-  };
+    version: "prototype",
+    release: "1.0.0"
+  }
 </script>
 
 <style lang="scss" scoped>
@@ -161,8 +162,9 @@ See below for additional examples about passing `props` to `Elements` and `Patte
   export default {
     name: "VueLink",
     version: "prototype",
+    release: "1.0.0",
     props: ["href"],
-  };
+  }
 </script>
 ```
 
@@ -179,7 +181,8 @@ See below for additional examples about passing `props` to `Elements` and `Patte
   export default {
     name: "MyTemplate",
     version: "prototype",
-  };
+    release: "1.0.0"
+  }
 </script>
 ```
 
