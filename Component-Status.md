@@ -8,7 +8,7 @@ Components in the system are labelled with status labels that reflect their stat
   export default {
     name: "Heading",
     version: "prototype",
-    addedInVersion: "1.0.0"
+    release: "1.0.0"
   }
 </script>
 ```
