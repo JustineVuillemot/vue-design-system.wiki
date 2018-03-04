@@ -1,4 +1,4 @@
-Components in the system are labelled with status labels that reflect their state of completion. This is achieved using `version` option:
+Components in the system are labelled with status labels that reflect their state of completion. This is achieved using `status` option:
 
 ```html
 <script>
@@ -7,7 +7,7 @@ Components in the system are labelled with status labels that reflect their stat
    */
   export default {
     name: "Heading",
-    version: "prototype",
+    status: "prototype",
     release: "1.0.0"
   }
 </script>
