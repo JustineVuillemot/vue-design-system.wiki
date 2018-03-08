@@ -17,7 +17,8 @@ In addition, you can include JSDoc style comment blocks inside your `<script/>` 
    */
   export default {
     name: "Wrapper",
-    version: "prototype",
+    status: "prototype",
+    version: "1.0.0",
     props: {
       /**
        * The html element name used for the wrapper.
@@ -46,7 +47,8 @@ Finally, the wrapper `Element` with all the documentation added:
    */
   export default {
     name: "Wrapper",
-    version: "prototype",
+    status: "prototype",
+    version: "1.0.0",
     props: {
       /**
        * The html element name used for the wrapper.
@@ -62,8 +64,8 @@ Finally, the wrapper `Element` with all the documentation added:
 <style lang="scss" scoped>
   .wrapper {
     @include reset;
+    @include inset-space($space-large);
     width: 100%;
-    padding: $space-large;
   }
 </style>
 
