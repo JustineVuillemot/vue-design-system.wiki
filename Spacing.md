@@ -1,4 +1,4 @@
-Spacing is hard which is why Vue Design System has Sass mixins and clear guidelines to help. Vue Design System introduces the following concepts for spacing:
+Spacing is hard which is why Vue Design System has Sass mixins and guidelines to help. Vue Design System introduces the following concepts for spacing:
 
 * **Inset spacing:** For all user interface containers.
 * **Inset squish spacing:** Same as previous, but a squished inset reduces space top and bottom, for example by 50%. Used for buttons, inputs, data table cells, list items, etc.
