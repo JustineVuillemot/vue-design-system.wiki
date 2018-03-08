@@ -5,11 +5,11 @@ Spacing is hard which is why Vue Design System has Sass mixins and clear guideli
 * **Stack spacing:** For all stacked content. So for example panels, form fields and anything else that is stacked vertically.
 * **Inline spacing:** For pills, tags, breadcrumbs, side-by-side form fields etc. Things that are displayed inline.
 
-## Advantages your team gets by using these mixins:
+## Advantages your team gets:
 
 * Most components come with spacing included using the above mixins.
 * A developer is able to just lay out components and they will take care of the spacing automatically as well as they can.
-* Collisions with component level spacing and inset spacing are solved systematically usinh advanced CSS selectors inside space mixins.
+* Collisions with component level spacing and inset spacing are solved systematically using advanced CSS selectors inside space mixins.
 
 ## Resources:
 
