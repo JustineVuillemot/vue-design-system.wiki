@@ -5,6 +5,30 @@ Spacing is hard which is why Vue Design System has Sass mixins and clear guideli
 * **Stack spacing:** For all stacked content. So for example panels, form fields and anything else that is stacked vertically.
 * **Inline spacing:** For pills, tags, breadcrumbs, side-by-side form fields etc. Things that are displayed inline.
 
+You simply use these @mixins like this:
+
+```scss
+// Stack space
+.heading {
+  @include stack-space($space-large);
+}
+// Inset space
+.container {
+  @include inset-space($space-x-large);
+}
+// Inline space
+.pill {
+  @include inline-space($space-small);
+}
+// You can also combine inset/inset-squish and inline/stack space
+.button {
+  @include inset-squish-space($space-large);
+  @include inline-space($space-small);
+}
+```
+
+These Sass helpers are located in [src/styles/_spacing.scss]()
+
 ## Advantages:
 
 * Most components come with spacing included using the above mixins.
