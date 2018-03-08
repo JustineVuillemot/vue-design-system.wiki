@@ -4,6 +4,7 @@
 * **[Directory Structure](https://github.com/viljamis/vue-design-system/wiki/directory-structure)**
 * **[Working with the System](https://github.com/viljamis/vue-design-system/wiki/working-with-the-system)**
 * **[Editing Living Documentation](https://github.com/viljamis/vue-design-system/wiki/editing-living-documentation)**
+* **[Spacing](https://github.com/viljamis/vue-design-system/wiki/spacing)**
 * **[Component Status](https://github.com/viljamis/vue-design-system/wiki/Component-Status)**
 * **[Component QA](https://github.com/viljamis/vue-design-system/wiki/Component-QA)**
 * **[Contributing](https://github.com/viljamis/vue-design-system/blob/master/CONTRIBUTING.md)**
