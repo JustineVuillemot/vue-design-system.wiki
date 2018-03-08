@@ -13,7 +13,7 @@ Spacing is hard which is why Vue Design System has Sass mixins and clear guideli
 
 ## Resources:
 
-Most of these overall ideas are from the following articles:
+Most of these ideas are from the following articles:
 
 * Space in Design Systems: https://medium.com/eightshapes-llc/space-in-design-systems-188bcbae0d62
 * A framework for creating a predictable & harmonious spacing system for faster design-dev handoff: https://blog.prototypr.io/a-framework-for-creating-a-predictable-and-harmonious-spacing-system-8eee8aaf773c
