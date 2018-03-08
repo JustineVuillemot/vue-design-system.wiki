@@ -26,7 +26,7 @@ There are a few rules around prefixing things, that you’ll want to follow to k
 Vue Design System uses the following convention:
 
 * **Default:** The default unit is always called `base`.
-* **Smaller than default:** When you want to define a size that is smaller than `base` it should be named either `small` or `tiny`.
+* **Smaller than default:** When you want to define a size that is smaller than `base` it should be named either `small`, `x-small`, `xx-small` and so on.
 * **Larger than default:** When you want to define a size that is larger than `base` we use `medium`, `large`, `x-large`, `xx-large` and so on. A concrete example of this looks like:
 
 ```
