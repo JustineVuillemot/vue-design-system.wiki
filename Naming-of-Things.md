@@ -40,8 +40,10 @@ font_size_base:
   value: "16px"
 font_size_small:
   value: "13px"
-font_size_tiny:
+font_size_x_small:
   value: "11px"
+font_size_xx_small:
+  value: "8px"
 ```
 
 ## Naming Colors
