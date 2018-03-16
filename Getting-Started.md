@@ -49,7 +49,7 @@ Make sure read also the explanation about usage in [Overview](#overview) section
 There are a few things you need to do to accomplish this. While the package.json has been prepared for this kind of usage, you will have to rename the project before running the build script. Find the below line from `package.json` to name your design system:
 
 ```json
-  "name": "vue-design-system",
+"name": "vue-design-system",
 ```
 
 After you’ve renamed the project, you should be able to build your Design System for production in a way that allows the system to be published and used as an NPM module by running the following command:
