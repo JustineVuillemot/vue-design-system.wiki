@@ -2,7 +2,7 @@
 
 There’re a few ways to use Vue Design System with your applications:
 
-* The recommended way is to keep Vue Design System separate from your applications and use the design system library via NPM (as a private dependency).
+* The recommended way is to keep Vue Design System separate from your applications and use the system library via NPM (as a private dependency).
 * If you have *only* one application, you can also have everything inside the same project, since the docs and app logic are separated. This isn’t the recommended way though as it doesn’t scale as easily.
 * For system prototyping and getting started I’m still recommending the above approach as it’s the fastest way to get started and doesn’t require much/any configuration. Once the system has matured enough, you can move onto using it as NPM dependency.
 * Organizations that have more than just Vue.js based applications can benefit from Vue Design System as well. Tokens which store visual design attributes are universal and can be used on any platform.
