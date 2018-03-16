@@ -46,7 +46,7 @@ Make sure to also read the explanation about usage in [Overview](#overview) sect
 
 ## Using Design System as NPM Module
 
-There are a few things you need to do to accomplish this. While the package.json has been prepared for this kind of usage, you will have to rename the project before running the build script. Find the below line from `package.json` to name your design system:
+There are a few things that you need to do to accomplish this. While the package.json has been prepared for this kind of usage, you will have to rename the project before running the build script. Find the below line from `package.json` to name your design system:
 
 ```json
 "name": "vue-design-system",
