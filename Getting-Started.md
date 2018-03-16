@@ -52,6 +52,9 @@ To build your Design System for production with minification _(Allows the design
 npm run build:system
 ```
 
+This command will first create your tokens in json and scss formats and then build the design system library. Once done, you should see a list of assets created and their file sizes. With the default configuration this creates `system.js` and `system.css` under a directory called `system`.
+
+
 ## Build Design System’s playground for production
 
 Build Vue.js app (playground) for production with minification:
