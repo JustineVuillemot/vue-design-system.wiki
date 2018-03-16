@@ -42,7 +42,7 @@ If you still feel like the documentation is missing something and you can’t fi
 
 The recommended way is to keep Vue Design System separate from your existing applications and use the design system library as a private NPM dependency. See instructions below on how to release a new version of the system library.
 
-Make sure read also the explanation about usage in [Overview](#overview) section.
+Make sure to also read the explanation about usage in [Overview](#overview) section.
 
 ## Using Design System as NPM Module
 
