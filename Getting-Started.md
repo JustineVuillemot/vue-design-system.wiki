@@ -44,15 +44,36 @@ The recommended way is to keep Vue Design System separate from your existing app
 
 Make sure read also the explanation about usage in [Overview](#overview) section.
 
-## Using Design System as NPM dependency
+## Using Design System as NPM Module
 
-To build your Design System for production with minification _(Allows the design system to be published and used as an NPM module):_
+There are a few things you need to do to accomplish this. While the package.json has been prepared for this kind of usage, you will have to rename the project before running the build script. Find the below line from `package.json` to name your design system:
+
+```json
+  "name": "vue-design-system",
+``
+
+After you’ve renamed the project, you should be able to build your Design System for production in a way that allows the system to be published and used as an NPM module by running the following command:
 
 ```bash
 npm run build:system
 ```
 
-This command will first create your tokens in json and scss formats and then build the design system library. Once done, you should see a list of assets created and their file sizes. With the default configuration this creates `system.js` and `system.css` under a directory `dist/system`.
+This command will first re-create your tokens in json and scss formats and then build the design system library. Once done, you should see a list of assets created and their file sizes. With the default configuration this creates `system.js` and `system.css` under `dist/system`.
+
+You should be now able to test locally that everything works by installing the system to another Vue project (you’ll need to change the path to match your own file system):
+
+```bash
+npm install --save file:/Users/viljamis/code/vue-design-system
+```
+
+Once the design system module is installed successfully, you can import the system like this for example in your `main.js` file:
+
+```js
+import system from 'vue-design-system'
+import 'vue-design-system/dist/system/system.css'
+
+Vue.use(system)
+``
 
 
 ## Build Design System’s playground for production
