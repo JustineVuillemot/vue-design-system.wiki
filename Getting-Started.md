@@ -50,7 +50,7 @@ There are a few things you need to do to accomplish this. While the package.json
 
 ```json
   "name": "vue-design-system",
-``
+```
 
 After you’ve renamed the project, you should be able to build your Design System for production in a way that allows the system to be published and used as an NPM module by running the following command:
 
