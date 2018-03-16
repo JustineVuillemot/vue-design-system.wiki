@@ -40,7 +40,9 @@ If you still feel like the documentation is missing something and you can’t fi
 
 ## Using Vue Design System in an existing project
 
-The recommended way is to keep Vue Design System separate from your existing applications and use the design system library as a private NPM dependency. See instructions below on how to release a new version of the system library.
+The recommended way is to keep Vue Design System separate from your existing applications and use the design system library as a private NPM dependency. What this basically means, is that your system’s base tokens, elements and patterns live in the system project and are only imported into your existing applications. 
+
+The benefit of this is that all your applications will have one centralized source of truth which is easier to scale and maintain. See instructions below on how to use Vue Design System through NPM.
 
 Make sure to also read the explanation about usage in [Overview](#overview) section.
 
