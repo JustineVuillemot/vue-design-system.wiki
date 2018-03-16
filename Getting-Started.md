@@ -1,4 +1,15 @@
-**Get started by cloning the repo and installing dependencies:**
+## Overview
+
+There’re a few ways to use Vue Design System with your applications:
+
+* The recommended way is to keep Vue Design System separate from your applications and use the design system library via NPM (as a private dependency).
+* If you have *only* one application, you can also have everything inside the same project, since the docs and app logic are separated. This isn’t the recommended way though as it doesn’t scale as easily.
+* For system prototyping and getting started I’m still recommending the above approach as it’s the fastest way to get started and doesn’t require much/any configuration. Once the system has matured enough, you can move onto using it as NPM dependency.
+* Organizations that have more than just Vue.js based applications can benefit from Vue Design System as well. Tokens which store visual design attributes are universal and can be used on any platform.
+
+## Getting Started
+
+Get started by cloning the repo and installing dependencies:
 
 ```bash
 git clone git@github.com:viljamis/vue-design-system.git
@@ -8,29 +19,39 @@ npm install
 
 Make sure that you also have the latest [Node.js](https://nodejs.org/en/) _(at least 8.2.1)_ installed.
 
-After installing dependencies, you can start up and serve the project at [http://localhost:8080](http://localhost:8080), by running the below command. This will also start up and serve the living documentation at [http://localhost:6060](http://localhost:6060).
+After installing dependencies, you can start up and serve the playground at [http://localhost:8080](http://localhost:8080), by running the below command. This will also start up and serve the living documentation at [http://localhost:6060](http://localhost:6060).
 
 ```bash
 npm start
 ```
 
-Build your Design System for production with minification _(Allows the design system to be published and used as an NPM module):_
+## Using Vue Design System in an existing project
+
+The recommended way is to keep Vue Design System separate from your existing applications and use the design system library as private NPM dependency. See instructions below on how to release a new version of the system library.
+
+## Using Design System as NPM dependency
+
+To build your Design System for production with minification _(Allows the design system to be published and used as an NPM module):_
 
 ```bash
 npm run build:system
 ```
 
-Build Vue.js app for production with minification:
+## Build Design System’s playground for production
+
+Build Vue.js app (playground) for production with minification:
 
 ```bash
 npm run build
 ```
 
-Build Vue.js app for production and view the bundle analyzer report:
+Build Vue.js app (playground) for production and view the bundle analyzer report:
 
 ```bash
 npm run build --report
 ```
+
+## Build Design System’s docs for production
 
 Build styleguide for production:
 
@@ -38,4 +59,6 @@ Build styleguide for production:
 npm run styleguide:build
 ```
 
-For a detailed explanation on how things work, check out the [Webpack guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
+## About Webpack
+
+For more details on how Webpack works, check out the [Webpack guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
