@@ -73,7 +73,7 @@ import system from 'vue-design-system'
 import 'vue-design-system/dist/system/system.css'
 
 Vue.use(system)
-``
+```
 
 
 ## Build Design System’s playground for production
