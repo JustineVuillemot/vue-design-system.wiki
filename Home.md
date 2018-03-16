@@ -6,16 +6,4 @@ The tool is built on top of [Vue.js](https://vuejs.org), [Vue Styleguidist](http
 
 Even though this is a system prototyping tool first and foremost, it has all the means to turn into your organization’s actual design system in the end.
 
-**Made by [@viljamis](https://twitter.com/viljamis) and other contributors. See also [the official website](https://vueds.com) of Vue Design System.**
-
-## Features
-
-* A set of interconnected patterns & practices for you and your team.
-* Global design tokens that can be used inside any component.
-* Design System can be used as an NPM dependency in another project.
-* Simple and sane SVG icon and @font-face defaults.
-* Live reloading for both the app and the system documentation.
-* Automatic generation of documentation.
-* Documentation and the app logic are separated, so you can have public docs while the app itself is private.
-* Autoprefixing, SCSS, Webpack & CSS extraction included by default _(Extend with lint-on-save & unit tests)._
-* And more…
+**Made by [@viljamis](https://twitter.com/viljamis) and other contributors. See also [the official website](https://vueds.com) of Vue Design System and [read my article](https://viljamis.com/2018/vue-design-system/) on the processes and workflow I use to get started with a new design system project.**
