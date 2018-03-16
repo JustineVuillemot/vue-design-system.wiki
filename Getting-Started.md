@@ -75,6 +75,7 @@ import 'vue-design-system/dist/system/system.css'
 Vue.use(system)
 ```
 
+All your components, patterns, and templates should now be automatically imported and available for usage the same way as they work inside the Design System.
 
 ## Build Design System’s playground for production
 
