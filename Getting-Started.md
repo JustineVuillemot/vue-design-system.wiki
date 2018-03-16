@@ -25,6 +25,19 @@ After installing dependencies, you can start up and serve the playground at [htt
 npm start
 ```
 
+Once you have the design system up and running the following resources should help you forward:
+
+1. [Example Component](https://github.com/viljamis/vue-design-system/blob/master/src/ExampleComponent.vue)
+2. [Terminology](https://github.com/viljamis/vue-design-system/wiki/terminology)
+3. [Directory Structure](https://github.com/viljamis/vue-design-system/wiki/directory-structure)
+4. [Naming of Things](https://github.com/viljamis/vue-design-system/wiki/naming-of-Things)
+5. [Working With The System](https://github.com/viljamis/vue-design-system/wiki/working-with-the-system)
+6. [Editing Living Documentation](https://github.com/viljamis/vue-design-system/wiki/editing-living-documentation)
+7. [Spacing](https://github.com/viljamis/vue-design-system/wiki/spacing)
+8. [Component Status](https://github.com/viljamis/vue-design-system/wiki/Component-Status)
+
+If you still feel like the documentation is missing something and you can’t find an answer to your questions, please [file an issue](https://github.com/viljamis/vue-design-system/issues/new) so that we can improve the docs.
+
 ## Using Vue Design System in an existing project
 
 The recommended way is to keep Vue Design System separate from your existing applications and use the design system library as private NPM dependency. See instructions below on how to release a new version of the system library (read also the explanation about usage in [Overview](#overview) section).
