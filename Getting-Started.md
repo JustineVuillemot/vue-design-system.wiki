@@ -44,7 +44,7 @@ The recommended way is to keep Vue Design System separate from your existing app
 
 The benefit of this is that all your applications will have one centralized source of truth which is easier to scale and maintain. See instructions below on how to use Vue Design System through NPM.
 
-## Using Design System as NPM Module
+## Using Design System as an NPM Module
 
 There are a few things that you need to do to accomplish this. While the package.json has been prepared for this kind of usage, you will have to rename the project before running the build script. Find the below line from `package.json` to name your design system:
 
