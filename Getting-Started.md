@@ -60,7 +60,7 @@ npm run build:system
 
 This command will first re-create your tokens in json and scss formats and then build the design system library. Once done, you should see a list of assets created and their file sizes. With the default configuration this creates `system.js` and `system.css` under `dist/system`.
 
-You should be now able to test locally that everything works by installing the system to another Vue project (you’ll need to change the path to match your own file system):
+Once finished, you should be able to test locally that everything works by installing the system to another Vue project (you’ll need to change the path to match your own file system):
 
 ```bash
 npm install --save file:/Users/viljamis/code/vue-design-system
