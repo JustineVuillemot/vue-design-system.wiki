@@ -59,7 +59,7 @@ Definitely. Change the `autoOpenBrowser` [setting in config](https://github.com/
 
 ### I want to start using Vue Design System with an existing Vue.js project, is that possible?
 
-Definitely possible, but I’m still working on the documentation. If you want to help, let me know.
+Definitely possible, see instructions in [Getting Started guide](https://github.com/viljamis/vue-design-system/wiki/getting-started#using-vue-design-system-in-an-existing-project).
 
 ### Why Vue.js and not React.js, Jekyll, or some other tool?
 
