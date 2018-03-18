@@ -74,3 +74,7 @@ Compared to Atomic Design, this setup doesn’t include molecule/page levels. Th
 ### Can this tool only be used with Vue.js based applications?
 
 Organizations that have more than just Vue.js based applications can benefit from Vue Design System as well. Tokens which store visual design attributes are universal and can be used on any platform.
+
+### Can I convert YAML tokens to more than just SCSS and JSON?
+
+Definitely. See [Theo’s docs](https://github.com/salesforce-ux/theo). It allows you to convert the tokens to almost any format you can think of. The formats used are being configured in [package.json](https://github.com/viljamis/vue-design-system/blob/master/package.json#L20)
