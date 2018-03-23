@@ -78,3 +78,7 @@ Organizations that have more than just Vue.js based applications can benefit fro
 ### Can I convert YAML tokens to more than just SCSS and JSON?
 
 Definitely. See [Theo’s docs](https://github.com/salesforce-ux/theo). It allows you to convert the tokens to almost any format you can think of. The formats used are being configured in [package.json](https://github.com/viljamis/vue-design-system/blob/master/package.json#L20).
+
+### Is it possible to get Vue Design System working on Windows?
+
+It is, but currently you’ll have to use Git Bash or something else that can run shell scripts. See instructions in [Getting Started](https://github.com/viljamis/vue-design-system/wiki/getting-started#getting-started-on-windows)
