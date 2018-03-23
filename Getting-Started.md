@@ -38,6 +38,10 @@ Once you have the design system up and running the following resources should he
 
 If you still feel like the documentation is missing something and you can’t find an answer to your questions, please [file an issue](https://github.com/viljamis/vue-design-system/issues/new) so that we can improve the docs.
 
+## Running Vue Design System on Windows
+
+If you’re using Windows, `npm start` command will give you an error in Windows Command Prompt. This is expected and happens because Windows Command Prompt doesn’t recognize the shell script (.sh) used to start Vue Design System. To get around this you should be able to start Vue Design System for example in [Git Bash](http://www.techoism.com/how-to-install-git-bash-on-windows/) that can run shell scripts.
+
 ## Using Vue Design System in an existing project
 
 The recommended way is to keep Vue Design System separate from your existing applications and use the design system library as a private NPM dependency. What this basically means, is that your system’s base tokens, elements and patterns live in the system project and are only imported into your existing applications. 
