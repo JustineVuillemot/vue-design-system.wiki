@@ -19,7 +19,7 @@ npm install
 
 Make sure that you also have the latest [Node.js](https://nodejs.org/en/) _(at least 8.2.1)_ installed.
 
-After installing dependencies, you can start up and serve the playground at [http://localhost:8080](http://localhost:8080), by running the below command. This will also start up and serve the living documentation at [http://localhost:6060](http://localhost:6060).
+After installing dependencies, you can start up and serve the playground at [http://localhost:8080](http://localhost:8080), by running the below command. This will also start up and serve the living documentation at [http://localhost:6060](http://localhost:6060) (See below my notes related to [Windows usage](#getting-started-on-windows)).
 
 ```bash
 npm start
