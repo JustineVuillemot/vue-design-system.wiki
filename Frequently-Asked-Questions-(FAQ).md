@@ -81,4 +81,4 @@ Definitely. See [Theo’s docs](https://github.com/salesforce-ux/theo). It allow
 
 ### Is it possible to get Vue Design System working on Windows?
 
-It is, but currently you’ll have to use Git Bash or something else that can run shell scripts. See instructions in [Getting Started](https://github.com/viljamis/vue-design-system/wiki/getting-started#getting-started-on-windows)
+It is, but currently you’ll have to use Git Bash or something else that can run shell scripts. See instructions in [Getting Started](https://github.com/viljamis/vue-design-system/wiki/getting-started#getting-started-on-windows).
