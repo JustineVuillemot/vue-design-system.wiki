@@ -38,7 +38,9 @@ Once you have the design system up and running the following resources should he
 
 ## Getting Started on Windows
 
-If you’re using Windows, `npm start` command will give you an error in Windows Command Prompt. This is expected and happens because Windows Command Prompt doesn’t recognize the shell script (.sh) used to start Vue Design System. To get around this you should be able to start Vue Design System for example in [Git Bash](http://www.techoism.com/how-to-install-git-bash-on-windows/) that can run shell scripts.
+If you’re using Windows, `npm start` command will likely give you an error in Windows Command Prompt. This is expected and happens because it doesn’t recognize the shell script `.sh` used to start Vue Design System.
+
+To get around this problem, you should be able to start Vue Design System for example in [Git Bash](http://www.techoism.com/how-to-install-git-bash-on-windows/) that can run shell scripts. In the future we will most likely get rid of this requirement, but for now this is unfortunately required.
 
 ## Using Vue Design System in an existing project
 
