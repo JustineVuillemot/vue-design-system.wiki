@@ -86,5 +86,3 @@ It is, but currently you’ll have to use Git Bash or something else that can ru
 ### Any plan to support visualization of different component states?
 
 Vue Design System uses a customized version of Vue Styleguidist for the Style Guide part which already supports something similar. You can for example define multiple examples in markdown format in the component’s <docs> section. See the [documentation for Vue Styleguidist](https://github.com/vue-styleguidist/vue-styleguidist) and React Styleguidist’s [explanation on the differences between Storybook and Styleguidist](https://react-styleguidist.js.org/docs/cookbook.html#whats-the-difference-between-styleguidist-and-storybook).
-
-I hope this helps.
