@@ -1,6 +1,6 @@
 ### What is the Vue Design System?
 
-Vue Design System is a tool for building Design Systems with Vue.js. It provides you and your team a set of organized tools, patterns & practices which work as the foundation for your Vue.js application development.
+It’s a tool for building Design Systems with Vue.js. It provides you and your team a set of organized tools, patterns & practices which work as the foundation for your application development.
 
 ### I want to start using Vue Design System with an existing Vue.js project, is that possible?
 
