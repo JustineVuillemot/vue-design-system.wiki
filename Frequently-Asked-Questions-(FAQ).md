@@ -12,6 +12,10 @@ It’s a tool for building Design Systems with Vue.js. It provides you and your 
 | Opera | Latest |
 | Safari | Latest | 
 
+### How do I get started?
+
+See the [Getting Started guide](https://github.com/viljamis/vue-design-system/wiki/getting-started) on GitHub.
+
 ### I want to start using Vue Design System with an existing Vue.js project, is that possible?
 
 Definitely possible, see instructions in [Getting Started guide](https://github.com/viljamis/vue-design-system/wiki/getting-started#using-vue-design-system-in-an-existing-project).
