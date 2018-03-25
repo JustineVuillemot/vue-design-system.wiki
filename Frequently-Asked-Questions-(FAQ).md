@@ -1,3 +1,33 @@
+### I want to start using Vue Design System with an existing Vue.js project, is that possible?
+
+Definitely possible, see instructions in [Getting Started guide](https://github.com/viljamis/vue-design-system/wiki/getting-started#using-vue-design-system-in-an-existing-project).
+
+### Why Vue.js and not React.js, Jekyll, or some other tool?
+
+**Short answer:** A personal preference that I’ve noticed working with my clients.
+
+**Long(er) answer:** The reason for choosing Vue.js over React or some other library is how easy it is to learn. If you know HTML, CSS, and a bit of JavaScript you’re ready to start using this tool and getting involved. This becomes especially important when we want to involve designers more into the process and move further away from static design tools. In addition, static site generators like Jekyll give you a bit too much freedom, which makes it harder for people to follow specific guidelines or a workflow.
+
+### Where are molecules and pages *(from Atomic Design)?*
+
+Compared to Atomic Design, this setup doesn’t include molecule/page levels. They’re omitted to help reduce the complexity of the system for its end-users.
+
+### Can this tool only be used with Vue.js based applications?
+
+Organizations that have more than just Vue.js based applications can benefit from Vue Design System as well. Tokens which store visual design attributes are universal and can be used on any platform.
+
+### Can I convert YAML tokens to more than just SCSS and JSON?
+
+Definitely. See [Theo’s docs](https://github.com/salesforce-ux/theo). It allows you to convert the tokens to almost any format you can think of. The formats used are being configured in [package.json](https://github.com/viljamis/vue-design-system/blob/master/package.json#L20).
+
+### Is it possible to get Vue Design System working on Windows?
+
+It is, but currently you’ll have to use Git Bash or something else that can run shell scripts. See instructions in [Getting Started](https://github.com/viljamis/vue-design-system/wiki/getting-started#getting-started-on-windows).
+
+### Any plan to support visualization of different component states?
+
+Vue Design System uses a customized version of [Vue Styleguidist](https://github.com/vue-styleguidist/vue-styleguidist) for the styleguide part which already supports something similar. You can for example define multiple examples in markdown format in the component’s `<docs>` section. See the [documentation for Vue Styleguidist](https://github.com/vue-styleguidist/vue-styleguidist) and React Styleguidist’s [explanation on the differences between Storybook and Styleguidist](https://react-styleguidist.js.org/docs/cookbook.html#whats-the-difference-between-styleguidist-and-storybook).
+
 ### I’m trying to use the default `Icon` element included, but can’t figure out what icons are available?
 
 Icons are inside `src/assets/icons` directory, so you can just add any icons that you need. Use for example SVG files from [Font Awesome](https://github.com/encharm/Font-Awesome-SVG-PNG/tree/master/black/svg).
@@ -56,33 +86,3 @@ Vue Design System is not a front-end component library and never will be. Instea
 ### Is it possible to disable browser from auto opening a new window when starting up the server?
 
 Definitely. Change the `autoOpenBrowser` [setting in config](https://github.com/viljamis/vue-design-system/blob/master/config/index.js#L69) to `false`.
-
-### I want to start using Vue Design System with an existing Vue.js project, is that possible?
-
-Definitely possible, see instructions in [Getting Started guide](https://github.com/viljamis/vue-design-system/wiki/getting-started#using-vue-design-system-in-an-existing-project).
-
-### Why Vue.js and not React.js, Jekyll, or some other tool?
-
-**Short answer:** A personal preference that I’ve noticed working with my clients.
-
-**Long(er) answer:** The reason for choosing Vue.js over React or some other library is how easy it is to learn. If you know HTML, CSS, and a bit of JavaScript you’re ready to start using this tool and getting involved. This becomes especially important when we want to involve designers more into the process and move further away from static design tools. In addition, static site generators like Jekyll give you a bit too much freedom, which makes it harder for people to follow specific guidelines or a workflow.
-
-### Where are molecules and pages *(from Atomic Design)?*
-
-Compared to Atomic Design, this setup doesn’t include molecule/page levels. They’re omitted to help reduce the complexity of the system for its end-users.
-
-### Can this tool only be used with Vue.js based applications?
-
-Organizations that have more than just Vue.js based applications can benefit from Vue Design System as well. Tokens which store visual design attributes are universal and can be used on any platform.
-
-### Can I convert YAML tokens to more than just SCSS and JSON?
-
-Definitely. See [Theo’s docs](https://github.com/salesforce-ux/theo). It allows you to convert the tokens to almost any format you can think of. The formats used are being configured in [package.json](https://github.com/viljamis/vue-design-system/blob/master/package.json#L20).
-
-### Is it possible to get Vue Design System working on Windows?
-
-It is, but currently you’ll have to use Git Bash or something else that can run shell scripts. See instructions in [Getting Started](https://github.com/viljamis/vue-design-system/wiki/getting-started#getting-started-on-windows).
-
-### Any plan to support visualization of different component states?
-
-Vue Design System uses a customized version of [Vue Styleguidist](https://github.com/vue-styleguidist/vue-styleguidist) for the styleguide part which already supports something similar. You can for example define multiple examples in markdown format in the component’s `<docs>` section. See the [documentation for Vue Styleguidist](https://github.com/vue-styleguidist/vue-styleguidist) and React Styleguidist’s [explanation on the differences between Storybook and Styleguidist](https://react-styleguidist.js.org/docs/cookbook.html#whats-the-difference-between-styleguidist-and-storybook).
