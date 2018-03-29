@@ -19,7 +19,7 @@ npm install
 
 Make sure that you also have the latest [Node.js](https://nodejs.org/en/) _(at least 8.2.1)_ installed.
 
-After installing dependencies, you can start up and serve the playground at [http://localhost:8080](http://localhost:8080), by running the below command. This will also start up and serve the living documentation at [http://localhost:6060](http://localhost:6060) _(If using Windows, scroll down for [additional instructions](#getting-started-on-windows))_.
+After installing dependencies, you can start up and serve the playground at [http://localhost:8080](http://localhost:8080), by running the below command. This will also start up and serve the living documentation at [http://localhost:6060](http://localhost:6060). These same instructions should work on both macOS and Windows.
 
 ```bash
 npm start
@@ -35,12 +35,6 @@ Once you have the design system up and running the following resources should he
 6. [Editing Living Documentation](https://github.com/viljamis/vue-design-system/wiki/editing-living-documentation)
 7. [Spacing](https://github.com/viljamis/vue-design-system/wiki/spacing)
 8. [Component Status](https://github.com/viljamis/vue-design-system/wiki/Component-Status)
-
-## Getting Started on Windows
-
-If you’re using Windows, `npm start` command will likely give you an error in Windows Command Prompt. This is expected and happens because it doesn’t recognize the shell script `.sh` used to start Vue Design System.
-
-To get around this problem, you should be able to start Vue Design System for example in [Git Bash](http://www.techoism.com/how-to-install-git-bash-on-windows/) that can run shell scripts. In the future we will most likely get rid of this requirement, but for now this is unfortunately required.
 
 ## Using Vue Design System in an existing project
 
