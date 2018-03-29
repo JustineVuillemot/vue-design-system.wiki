@@ -4,6 +4,8 @@ Vue Design System is an open source tool for building UI Design Systems with [Vu
 
 ## What browsers are supported?
 
+The development environment supports the following browsers. To tweak browsers supported in production you will want to edit the [browsers list in package.json](https://github.com/viljamis/vue-design-system/blob/master/package.json#L124-L132).
+
 | BROWSER         | VERSION |
 | --------------- | ------- |
 | Google Chrome   | Latest  |
