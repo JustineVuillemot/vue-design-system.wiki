@@ -101,11 +101,11 @@ npm run build:docs
 
 ## All available build commands
 
-✅ `npm run build:system` builds the design system for NPM
-✅ `npm run build:system --report` builds the design system for NPM and gives you bundle analyzer report.
-✅ `npm run build:docs` builds the design system docs
-✅ `npm run build:app` builds the Vue app
-✅ `npm run build:app --report` builds the Vue app and gives you bundle analyzer report.
+* `npm run build:system` builds the design system for NPM
+* `npm run build:system --report` builds the design system for NPM and gives you bundle analyzer report.
+* `npm run build:docs` builds the design system docs
+* `npm run build:app` builds the Vue app
+* `npm run build:app --report` builds the Vue app and gives you bundle analyzer report.
 
 ## About Webpack
 
