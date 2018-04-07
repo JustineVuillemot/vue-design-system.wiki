@@ -8,7 +8,7 @@ There’s also `styles` directory which includes generic `functions`, `mixins` a
 
 `docs` directory includes any custom content that is shown in the living system documentation.
 
-`config` directory includes configuration for the development environment and build processes.
+`config` directory includes configuration for the living system documentation, development environment, and build processes.
 
 Finally, `test` directory includes unit tests for Vue Design System.
 
