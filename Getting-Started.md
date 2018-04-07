@@ -99,6 +99,20 @@ Build docs for production:
 npm run build:docs
 ```
 
+## Running tests
+
+Lint the code with ESLint:
+
+```bash
+npm run lint
+```
+
+Run unit tests with Jest:
+
+```bash
+npm run test
+```
+
 ## All available build commands
 
 * `npm run build:system` builds the design system for NPM
