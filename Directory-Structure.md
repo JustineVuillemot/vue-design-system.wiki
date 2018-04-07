@@ -27,5 +27,7 @@ Finally, `docs` includes any custom content that is shown in the living system d
 │   ├─ components
 │   └─ utils
 ├─ config
+├─ test
+│   └─ unit
 └─ build
 ```
