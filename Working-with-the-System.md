@@ -1,6 +1,6 @@
 ## `Tokens`
 
-Tokens are the visual design atoms of the design system. Specifically, they are named entities that store visual design attributes.
+Design tokens are the atoms of the system as [Salesforce](https://www.lightningdesignsystem.com/design-tokens/) describes them. In Vue Design System they are used instead of hard coded values to ensure a better consistency across any platform.
 
 
 ### Creating a new `Token`
