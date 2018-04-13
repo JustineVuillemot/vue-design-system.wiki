@@ -12,7 +12,7 @@ There’re a few ways to use Vue Design System with your applications:
 Get started by cloning the repo and installing dependencies:
 
 ```bash
-git clone git@github.com:viljamis/vue-design-system.git
+git clone https://github.com/viljamis/vue-design-system.git
 cd vue-design-system
 npm install
 ```
