@@ -9,7 +9,7 @@ There’re a few ways to use Vue Design System with your applications:
 
 ## Getting Started
 
-Get started by cloning the repo and installing dependencies _(please note that yarn install won’t work)_:
+Get started by cloning the repo and installing dependencies _(please note that running `yarn install` won’t work)_:
 
 ```bash
 git clone https://github.com/viljamis/vue-design-system.git
