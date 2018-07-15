@@ -68,7 +68,7 @@ Once the design system module is installed successfully, you can import the syst
 
 ```js
 import system from 'vue-design-system'
-import 'vue-design-system/dist/system/system.css'
+import 'vue-design-system/dist/system.css'
 
 Vue.use(system)
 ```
