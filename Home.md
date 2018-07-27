@@ -1,4 +1,3 @@
-Test de modification sur un wiki qui ne m'appartient pas.
 # Vue Design System Docs
 
 **Vue Design System** is an open source tool for building UI Design Systems with [Vue.js](https://vuejs.org). It provides you and your team a set of organized tools, patterns & practices that work as the foundation for your application development.
