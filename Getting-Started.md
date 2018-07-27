@@ -50,6 +50,8 @@ There are a few things that you need to do to accomplish this. While the package
 "name": "vue-design-system",
 ```
 
+### Installing it locally for testing
+
 After you’ve renamed the project, you should be able to build your Design System for production in a way that allows the system to be published and used as an NPM module by running the following command:
 
 ```bash
@@ -63,6 +65,32 @@ Once finished, you should be able to test locally that everything works by insta
 ```bash
 npm install --save file:/Users/viljamis/code/vue-design-system
 ```
+
+### Installing it from a distant repository
+
+You should try this installation way once you've already achieved the local one above.
+This can be useful if you share an application with other developpers without having everyone to install the design system locally and updating the package.json file with their personal path to it.
+
+You've got two things to do if you want to use vue-desing-system directly from a distant repository.
+
+At first you need to check if there is a `prepack` script in the `package.json` file of the design system.
+The `prepack` script will help us building the system while installing it. This way, we are creating the files we'll need below.
+If it doesn't already exists, here is what it should look like :
+
+```bash
+"prepare": "npm install npm-run-all && npm install theo && npm run build:system"
+```
+
+What we are doing here is : we install the `npm-run-all` and the `theo` modules because they are dev dependencies needed for the building script to work and we are then launching the building script.
+
+Secondly you need to move to your application where you want to install the design system and check you're using the lastest node version (`prepack` only works for npm v5 and higher).
+Then you just have to give your repository name as the parameter of the install command (be careful which branch you did the update branch) :
+
+```bash
+npm install <git design system remote url> --save
+```
+
+### Integrating it in your application
 
 Once the design system module is installed successfully, you can import the system like this for example in your `main.js` file _(remember to replace “vue-design-system” with whatever name you used in your package.json):_
 
